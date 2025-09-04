@@ -11,7 +11,7 @@ Accessibility: Basic accessibility with alt text and keyboard navigation.
 
 Setup Instructions
 
-Clone the repository:git clone <repository-url>
+Clone the repository:git clone <https://github.com/RIYAZ18843/hedamo-product-showcase>
 
 
 Navigate to the project directory:cd hedamo-product-showcase
@@ -38,7 +38,7 @@ Connect the repository to Vercel/Netlify.
 Use the default Vite build settings (npm run build outputs to dist folder).
 
 Live Demo
-[Insert live demo link here after deployment]
+[https://hedamo-product-showcase-ten.vercel.app/]
 Technologies Used
 
 Vite
