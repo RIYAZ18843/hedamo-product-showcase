@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "name": "Hedamo Organic Honey",
+    "image": "/honey.jpg",
+    "imageFallback": "https://images.unsplash.com/photo-1587049352846-4a222e7844a1?q=80&w=800&auto=format&fit=crop",
+    "dummyImage": "https://via.placeholder.com/400x300?text=Honey",
+    "category": "Food",
+    "description": "Pure wild honey harvested from organic farms.",
+    "features": ["Unprocessed", "Nutrient-rich", "Eco-friendly"],
+    "nutrition": { "calories": "70", "sugar": "15g", "protein": "0.3g" },
+    "traceability": { "origin": "Himalayan Farms", "harvestDate": "2025-06-15" },
+    "reviews": ["Great taste!", "Very natural and pure."]
+  },
+  {
+    "id": 2,
+    "name": "Hedamo Organic Coffee",
+    "image": "/coffee.jpg",
+    "imageFallback": "https://images.unsplash.com/photo-1494314675226-cca9c350bebf?q=80&w=800&auto=format&fit=crop",
+    "dummyImage": "https://via.placeholder.com/400x300?text=Coffee",
+    "category": "Beverage",
+    "description": "Rich organic coffee beans from sustainable farms.",
+    "features": ["Single-origin", "Fair-trade", "Bold flavor"],
+    "nutrition": { "calories": "2", "caffeine": "95mg" },
+    "traceability": { "origin": "Ethiopian Highlands", "harvestDate": "2025-03-10" },
+    "reviews": ["Bold and smooth!", "Perfect morning brew."]
+  },
+  {
+    "id": 3,
+    "name": "Hedamo Organic Olive Oil",
+    "image": "/olive-oil.jpg",
+    "imageFallback": "https://images.unsplash.com/photo-1607007835648-9c335a7236b7?q=80&w=800&auto=format&fit=crop",
+    "dummyImage": "https://via.placeholder.com/400x300?text=Olive+Oil",
+    "category": "Food",
+    "description": "Cold-pressed extra virgin olive oil from Mediterranean groves.",
+    "features": ["Cold-pressed", "Organic", "Rich in antioxidants"],
+    "nutrition": { "calories": "120", "fat": "14g", "saturatedFat": "2g" },
+    "traceability": { "origin": "Tuscan Groves", "harvestDate": "2025-04-20" },
+    "reviews": ["Smooth and flavorful!", "Perfect for cooking and salads."]
+  },
+  {
+    "id": 4,
+    "name": "Hedamo Organic Green Tea",
+    "image": "/green-tea.jpg",
+    "imageFallback": "https://images.unsplash.com/photo-1627432477762-3d7f2a96ce71?q=80&w=800&auto=format&fit=crop",
+    "dummyImage": "https://via.placeholder.com/400x300?text=Green+Tea",
+    "category": "Beverage",
+    "description": "Pure organic green tea leaves from high-altitude plantations.",
+    "features": ["Hand-picked", "High in antioxidants", "Sustainable"],
+    "nutrition": { "calories": "0", "caffeine": "20mg" },
+    "traceability": { "origin": "Darjeeling Estates", "harvestDate": "2025-05-12" },
+    "reviews": ["Refreshing and light!", "Great for daily sipping."]
+  }
+]
